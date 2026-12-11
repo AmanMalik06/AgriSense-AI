@@ -1,0 +1,11 @@
+state,district,crop,season,crop_year,area_ha,typical_area_ha,ratio
+Maharashtra,SOLAPUR,Small millets,Rabi,2010,765000.0,550.0,1390.9
+Maharashtra,AHMEDNAGAR,Small millets,Rabi,2010,687100.0,400.0,1717.8
+Odisha,BALANGIR,Rice,Summer,2012,623000.0,3500.0,178.0
+Odisha,BARGARH,Rice,Summer,2012,687000.0,72000.0,9.5
+Rajasthan,JODHPUR,Bajra,Kharif,2002,45060.0,583902.0,0.1
+Maharashtra,PUNE,Small millets,Rabi,2010,524300.0,1100.0,476.6
+Rajasthan,CHURU,Gram,Rabi,1998,545286.0,41684.0,13.1
+Odisha,KALAHANDI,Rice,Summer,2012,542000.0,41500.0,13.1
+Odisha,MAYURBHANJ,Rice,Summer,2012,490000.0,4000.0,122.5
+Odisha,SUNDARGARH,Rice,Summer,2012,472000.0,1000.0,472.0

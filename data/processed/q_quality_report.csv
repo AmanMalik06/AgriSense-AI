@@ -1,0 +1,13 @@
+check_name,value
+raw rows,345336.0
+rows with missing production,4948.0
+rows with zero production,1466.0
+duplicate keys (district/crop/year/season),600.0
+reported yield != production/area (>0.01),3744.0
+rows flagged as area outliers,5957.0
+rows in partial 2020 year,319.0
+rows in crop_clean,333640.0
+districts in crop_clean,762.0
+crops in crop_clean,55.0
+rainfall subdivision-years,3030.0
+rainfall nulls,0.0
