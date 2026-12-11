@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Findings | AgriSense AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">🌱 AgriSense AI</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="problem.html">Problem</a></li>
+    <li><a href="solution.html">Solution</a></li>
+    <li><a href="findings.html">Findings</a></li>
+    <li><a href="architecture.html">Architecture</a></li>
+    <li><a href="roadmap.html">Roadmap</a></li>
+    <li><a href="team.html">Team</a></li>
+  </ul>
+</nav>
+
+<section class="section">
+  <h2>📊 What the data says</h2>
+  <p>
+    Before building any prediction model I analysed 17 years of district-level crop statistics
+    from the Ministry of Agriculture (Area, Production &amp; Yield, 2002–2018, 700+ districts)
+    together with IMD monsoon rainfall. The cleaning and analysis are done in SQL (DuckDB) and Python;
+    the full notebook and queries are on
+    <a href="https://github.com/AmanMalik06/AgriSense-AI">GitHub</a>.
+  </p>
+
+  <div class="stats">
+    <div class="stat"><div class="num">84%</div><div class="label">of the growth in rice output came from higher yield, not more land</div></div>
+    <div class="stat"><div class="num">8.6 MT</div><div class="label">extra rice a year if below-median states reached the median yield</div></div>
+    <div class="stat"><div class="num">r = 0.88</div><div class="label">link between monsoon rain and kharif rice yield in Chhattisgarh</div></div>
+    <div class="stat"><div class="num">82%</div><div class="label">of sugarcane comes from the top 10% of districts</div></div>
+  </div>
+</section>
+
+<section class="section">
+  <h3>🌾 Yield, not land, drove cereal growth</h3>
+  <p>
+    Rice output rose about 47% between 2002–04 and 2016–18 while rice area grew only 6%.
+    Pulses and soybean were the opposite: roughly half or more of their growth came from planting more land.
+  </p>
+  <figure>
+    <img src="images/02_area_vs_yield.png" alt="Area change vs yield change by crop">
+  </figure>
+
+  <h3>📍 The yield gap is concentrated in the east</h3>
+  <p>
+    Punjab gets 4.1 t/ha from its rice; Chhattisgarh, with more rice land, gets 1.7.
+    Chhattisgarh, Odisha and Jharkhand account for about two-thirds of the 8.6 MT gap.
+    The good news: these states are improving fastest, Madhya Pradesh rice yield went from 0.8 to 2.2 t/ha.
+  </p>
+  <figure>
+    <img src="images/03_rice_yield_gap.png" alt="Rice yield by state against the median">
+  </figure>
+
+  <h3>🌧️ Rainfed states still ride the monsoon</h3>
+  <p>
+    After removing each state's long-run trend, Chhattisgarh's kharif rice yield moves almost one-for-one
+    with June–September rainfall. Irrigated Punjab barely reacts. Nationally, the 2002, 2009 and 2015
+    droughts each cost 6–8% of kharif rice yield.
+  </p>
+  <figure>
+    <img src="images/04_monsoon_sensitivity.png" alt="Rainfall departure vs yield deviation, Chhattisgarh and Punjab">
+  </figure>
+  <figure>
+    <img src="images/05_drought_years.png" alt="National kharif rice yield vs trend by year">
+  </figure>
+
+  <h3>🗺️ A few districts decide some crops</h3>
+  <p>
+    The top 10% of districts grow 75–82% of India's sugarcane, potato, arhar and soybean,
+    but only about 41–43% of rice and wheat. For those crops, local weather or pest problems move the national number.
+  </p>
+  <figure>
+    <img src="images/06_district_concentration.png" alt="Share of output from top 10% of districts">
+  </figure>
+
+  <p class="small">
+    Data: District-wise Area, Production &amp; Yield statistics (Directorate of Economics &amp; Statistics,
+    Ministry of Agriculture &amp; Farmers Welfare) and IMD sub-division rainfall, both published on data.gov.in.
+    District totals don't exactly match official national estimates, so comparisons between states are more
+    reliable than absolute totals.
+  </p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

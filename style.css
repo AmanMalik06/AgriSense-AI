@@ -170,3 +170,49 @@ footer {
   opacity: 1;
   transform: none;
 }
+
+/* FINDINGS */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+  margin: 25px 0 10px;
+}
+
+.stat {
+  background: linear-gradient(135deg, #e8f5e9, #ffffff);
+  border: 1px solid #c8e6c9;
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+
+.stat .num {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.stat .label {
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+.section figure {
+  margin: 25px 0 10px;
+}
+
+.section figure img {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+}
+
+.section figcaption {
+  font-size: 0.9rem;
+  color: #558b2f;
+  margin-top: 6px;
+}
+
+.small {
+  font-size: 0.9rem;
+}
